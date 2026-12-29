@@ -1,0 +1,128 @@
+.chess-hud {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    font-family: Roboto, sans-serif;
+    color: #f8f5ef;
+}
+
+.hud-top-left {
+    position: absolute;
+    top: var(--edge-inset);
+    left: var(--edge-inset);
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.turn-pip {
+    width: 1.05rem;
+    height: 1.05rem;
+    border-radius: 50%;
+    box-shadow: 0 0.12rem 0.4rem rgba(0, 0, 0, 0.38);
+}
+
+.turn-pip-white {
+    background: #f5efe4;
+    border: 0.12rem solid #6f4b33;
+}
+
+.turn-pip-black {
+    background: #262d3a;
+    border: 0.12rem solid #e2d5c1;
+}
+
+.status-label {
+    font-size: 1.08rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #fffdf8;
+    -webkit-text-stroke: 0.22rem rgba(36, 26, 18, 0.88);
+    paint-order: stroke fill;
+}
+
+.status-check {
+    color: #ffe4e1;
+    -webkit-text-stroke: 0.24rem #9e1c14;
+}
+
+.meta-tag {
+    font-family: "Roboto Mono", monospace;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #f7efe2;
+    -webkit-text-stroke: 0.18rem rgba(36, 26, 18, 0.82);
+    paint-order: stroke fill;
+}
+
+.hud-top-right {
+    position: absolute;
+    top: var(--edge-inset);
+    right: var(--edge-inset);
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    pointer-events: auto;
+}
+
+.hud-btn {
+    padding: 0.38rem 0.78rem;
+    border-radius: 999px;
+    border: 0.08rem solid rgba(59, 37, 24, 0.22);
+    background: rgba(250, 245, 236, 0.86);
+    color: #2c241d;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 120ms ease-out, background 120ms ease-out;
+}
+
+.hud-btn:hover {
+    background: #ffffff;
+    transform: scale(1.03);
+}
+
+.hud-btn:disabled {
+    opacity: 0.42;
+    cursor: default;
+    transform: none;
+}
+
+.hud-btn-primary {
+    background: #3b2518;
+    color: #f8f3eb;
+    border-color: #3b2518;
+}
+
+.hud-btn-primary:hover {
+    background: #543624;
+}
+
+.promo-bar {
+    position: absolute;
+    bottom: var(--edge-inset);
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    pointer-events: auto;
+}
+
+.promo-btn {
+    padding: 0.48rem 0.95rem;
+    border-radius: 999px;
+    border: 0.08rem solid rgba(59, 37, 24, 0.3);
+    background: rgba(250, 245, 236, 0.95);
+    color: #26201a;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.22);
+    transition: transform 120ms ease-out, background 120ms ease-out;
+}
+
+.promo-btn:hover {
+    background: #ffffff;
+    transform: scale(1.05);
+}
